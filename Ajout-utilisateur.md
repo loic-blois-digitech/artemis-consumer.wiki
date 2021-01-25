@@ -1,0 +1,7 @@
+- se positionner à la racine du dossier bin du broker (Ex: .\broker-test\bin)
+- effectuer la ligne de commande: artemis user add
+- saisir le user (Ex: consumer)
+- saisir le mot de passe (Ex: consumer)
+- saisir le role (Ex: cons)
+- saisir le user ayant les droits d'ajouter un user (Ex: admin)
+- saisir le mot de passe du user   ayant les droits d'ajouter un user (Ex: admin)
